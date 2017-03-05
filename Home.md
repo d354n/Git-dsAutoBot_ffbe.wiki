@@ -4,7 +4,7 @@ Program Description:
 * Bot for Final Fantasy Brave Exvius (FFBE) or other similar games should work too. 
 * You can customize the config file for your own preferences.
 * I do this on my spare time. If you find it useful, feel free to donate:
-* [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=627RXNQZFRMRG")
+* [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=627RXNQZFRMRG)
 
 Emulator:
 
