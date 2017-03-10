@@ -1,5 +1,3 @@
-# How to edit config_battle.lua
-
 Start (dont change anything):
 
     BattleCreate(varActionName)
