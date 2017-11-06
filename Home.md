@@ -34,3 +34,5 @@ Folder structure:
   * (other games maybe?)
 * main (don't change main program)
 
+Update:
+* If you want to chain attack, see Example in config_battle.lua in dungeon/earth_shrine/
