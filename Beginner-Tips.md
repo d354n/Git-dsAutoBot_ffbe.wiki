@@ -24,4 +24,6 @@
 3. Set what do you want to do
 4. Enjoy!
 5. If you like the script, you can donate or leave comments [here](http://ankulua.boards.net/thread/307/dsautobot-ffbe-similar-games). Thanks
+6. And you can buy the Ankulua Pro2, i think the free version has time limitation.
+
 
