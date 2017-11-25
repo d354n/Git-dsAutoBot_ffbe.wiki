@@ -23,5 +23,5 @@
 2. Click the play button in the upper right
 3. Set what do you want to do
 4. Enjoy!
-
+5. If you like the script, you can donate or leave comments [here](http://ankulua.boards.net/thread/307/dsautobot-ffbe-similar-games). Thanks
 
